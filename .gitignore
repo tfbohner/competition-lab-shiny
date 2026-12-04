@@ -1,0 +1,16 @@
+# Deployment leftovers from shinyapps.io
+manifest.json
+packrat/
+rsconnect/
+index.htm
+
+# Older draft of app.R and a Shiny gallery example used as a template
+appTB.R
+diamonds example.R
+
+# macOS and R files
+.DS_Store
+Icon?
+.Rhistory
+.RData
+.Rproj.user/
