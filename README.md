@@ -2,6 +2,8 @@
 
 An R Shiny app I built for undergraduates in BPSC 146 to explore their own greenhouse experiment data without writing code.
 
+![The app's Scatter tab: students pick variables, groupings and a fit line, and label the plot for their lab report](images/app-screenshot.png)
+
 Students grew *Amsinckia*, *Bromus* and chia in pots at different frequencies and under different watering treatments (for example, xeric), then weighed the dry biomass. The app lets them test their hypotheses about competition and frequency dependence:
 
 - **Scatter:** plot any two variables, color or facet by species, competitor or treatment, and add a linear fit with its p-value.
